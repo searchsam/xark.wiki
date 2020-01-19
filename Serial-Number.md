@@ -1,8 +1,8 @@
-### Número de Serie
+### Serial Number
 
-El número de serie es el identificador de la laptop XO dentro de Fundación Zamora Téran. En una cadena de 11 caracteres formado por las letras de la `A-Z` y números del `0-9`.
+The serial number identifies each **XO laptop** within the _Zamora Téran Foundation_. It is a string of 11 characters consisting of letters from "A" to "Z" (`A-Z`) and numbers from" 0 "to" 9 "(`0-9`).
 
-El Número de Serie se encuentra en el directorio `/home/.devkey`:
+The Serial Number is in the `/home/.devkey` file directory:
 
 ```html
 <input type="hidden" name="serialnum" value="CQF4460082A" />
