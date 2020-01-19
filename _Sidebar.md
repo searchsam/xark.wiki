@@ -1,6 +1,6 @@
 ## Device Information
 
-- [Serial Number](Serial Number).
+- [Serial Number](https://github.com/searchsam/xark/wiki#data).
 - UUniversally Unique IDentifier (UUID).
 - AcInstalled activities.
 - Journal Activity.
