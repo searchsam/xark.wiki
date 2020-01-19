@@ -8,7 +8,7 @@ Data extracted from the OX laptop.
 
 - Serial Number.
 - Universally Unique IDentifier (UUID).
-- AcInstalled activities.
+- Installed activities.
 - Journal Activity.
 - Activities logs.
 - RAM.
