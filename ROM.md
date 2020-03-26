@@ -1,5 +1,3 @@
-### ROM
-
 ROM memory in bytes.
 
 ```bash
