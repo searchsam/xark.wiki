@@ -4,6 +4,8 @@ The Journal is an Activity of the OLPC XO Laptop in charge of keeping track of a
 
 In this directory the entire metadata is generated in a directory for each Activity. These folders are named with the first two characters of the UID (Unique Identifier) corresponding to each Activity `56`. This folder contains another folder named with the complete UID (Unique Identifier) `56c315c3-13f1-483e-8846-a57d443f6e0b` (The Unique UID-Identifier has the same format as the UUID-Universal Unique Identifier) and there are Inside another folder called `metadata` forming a directory tree as follows `~/.sugar/defauld/datastore/56/56c315c3-13f1-483e-8846-a57d443f6e0b/metadata`.
 
+#### Activities logs
+
 The record of each activity will be stored in 17 files that are modified in relation to the said Activity being used. These files are:
 
 - `activity`: Name of the directory where the activity saves its resources `org.laptop.Terminal`.
