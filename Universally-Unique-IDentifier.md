@@ -1,5 +1,3 @@
-### Universally Unique IDentifier
-
 The UUID or Universal Unique Identifier is a unique hardware identifier per laptop. It is a string of 36 characters from "A" to "Z" (`A-Z`) and "0" to "9" (`0-9`) including `-`.
 
 This sequence of characters consists of 5 sections:
