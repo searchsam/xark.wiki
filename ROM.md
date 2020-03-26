@@ -4,6 +4,7 @@ ROM memory in bytes.
 
 ```bash
 $ df -H
+
 S.ficheros              Tamaño Usados  Disp Uso% Montado en
 devtmpfs                  4.2G      0  4.2G   0% /dev
 tmpfs                     4.2G   188M  4.0G   5% /dev/shm
