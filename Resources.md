@@ -1,0 +1,6 @@
+- <http://wiki.laptop.org/go/Activation_and_Developer_Keys#Getting_a_developer_key>
+- <http://wiki.laptop.org/go/Journal_Activity>
+- <http://wiki.laptop.org/go/School_server>
+- <http://wiki.laptop.org/go/School_Identity_Manager>
+- <https://stackoverflow.com/questions/17304225/how-to-detect-if-computer-is-contacted-to-the-internet-with-python>
+- <https://www.raspberrypi.org/forums/viewtopic.php?t=173157>
